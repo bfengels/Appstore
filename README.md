@@ -10,7 +10,9 @@ Webseite zur Vorstellung der Apps von BF Engels, gehostet als GitHub Pages.
 |------|-----|
 | Marketing-URL | https://bfengels.github.io/Appstore/ |
 | Support-URL | https://bfengels.github.io/Appstore/support.html |
+| Datenschutz (IOL calc) | https://bfengels.github.io/Appstore/apps/iol-calc/privacy.html |
 | Datenschutz (IOL Konstanten) | https://bfengels.github.io/Appstore/apps/iol-konstanten/privacy.html |
+| Datenschutz (TCapture) | https://bfengels.github.io/Appstore/apps/tcapture/privacy.html |
 
 ## GitHub Pages aktivieren
 
