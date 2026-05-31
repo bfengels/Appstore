@@ -2,19 +2,19 @@
 
 Webseite zur Vorstellung der Apps von BF Engels, gehostet als GitHub Pages.
 
-**Live-URL:** https://bfengels.github.io/AppStore/
+**Live-URL:** https://bfengels.github.io/Appstore/
 
 ## App Store Connect URLs
 
 | Feld | URL |
 |------|-----|
-| Marketing-URL | https://bfengels.github.io/AppStore/ |
-| Support-URL | https://bfengels.github.io/AppStore/support.html |
-| Datenschutz (IOL Konstanten) | https://bfengels.github.io/AppStore/apps/iol-konstanten/privacy.html |
+| Marketing-URL | https://bfengels.github.io/Appstore/ |
+| Support-URL | https://bfengels.github.io/Appstore/support.html |
+| Datenschutz (IOL Konstanten) | https://bfengels.github.io/Appstore/apps/iol-konstanten/privacy.html |
 
 ## GitHub Pages aktivieren
 
-1. Repository auf GitHub anlegen: `bfengels/AppStore`
+1. Repository: `bfengels/Appstore`
 2. Diesen Ordner pushen
 3. **Settings → Pages → Build and deployment → Branch:** `main`, Ordner `/ (root)`
 4. Nach wenigen Minuten ist die Seite unter der Live-URL erreichbar
